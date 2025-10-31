@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "id": "6761ddc7-6a3c-4019-8d38-cbb0aab10808",
+      "name": "Bob",
+      "email": "bob@example.com"
+    }
+  ]
+}
